@@ -2,7 +2,7 @@
 
 A clean-room, behaviour-preserving rebuild of MusicJP.
 
-> **Status:** Repository bootstrap and architecture baseline. This is not yet a runnable music player.
+> **Status:** V2 engineering foundation in progress. A typed API skeleton and shared contracts are now present; the full music player is not yet implemented.
 
 ## Product goals
 - Android-first music player with online discovery and playback.

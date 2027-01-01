@@ -22,5 +22,5 @@ Build a maintainable modular monolith and preserve V1 behaviour deliberately. Do
 - Record known limitations and platform-specific differences.
 - Prefer small pull requests with a single concern.
 
-## Immediate next work
+## Current implementation checkpoint\n\nThe first foundation slice is on branch `feature/v2-foundation`: npm workspaces, strict TypeScript configuration, shared track/error contracts, a minimal API health endpoint, structured 404 response, initial unit tests, and GitHub Actions quality workflow. This is not feature parity and has not yet been verified by a completed CI run.\n\n## Immediate next work
 Complete the V1 source audit before committing to detailed implementation choices. The current repository bootstrap is documentation-only and is not an installable app.
