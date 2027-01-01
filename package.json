@@ -1,0 +1,14 @@
+{
+  "name": "musicjp",
+  "version": "2.0.0",
+  "private": true,
+  "description": "MusicJP V2 monorepo",
+  "workspaces": ["apps/api", "packages/contracts"],
+  "scripts": {
+    "build": "npm run build --workspace @musicjp/contracts && npm run build --workspace @musicjp/api",
+    "typecheck": "npm run typecheck --workspace @musicjp/contracts && npm run typecheck --workspace @musicjp/api",
+    "test": "npm run test --workspace @musicjp/contracts && npm run test --workspace @musicjp/api"
+  },
+  "engines": { "node": ">=22" },
+  "devDependencies": { "typescript": "^5.8.3", "vitest": "^3.2.4" }
+}
